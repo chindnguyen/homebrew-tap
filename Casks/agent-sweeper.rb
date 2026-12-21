@@ -1,6 +1,6 @@
 cask "agent-sweeper" do
-  version "1.1.0"
-  sha256 "1e96f29da3d918a5d21280b3d2de4fab3d87627251276ce02fb4d283a4bdc092"
+  version "1.1.1"
+  sha256 "bbce2c262dbd14f3029c686a79ef40e5b0af338690e28df763c173ee1ea1394e"
 
   url "https://github.com/chindnguyen/agent-sweeper/releases/download/v#{version}/AgentSweeper-#{version}.dmg"
   name "Agent Sweeper"
